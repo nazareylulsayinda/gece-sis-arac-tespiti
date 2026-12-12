@@ -33,6 +33,15 @@ Gündüz fotoğraflarıyla eğitilen bir araç dedektörü gece ve siste başar�
 
 **Anlamlılık testi:** Fotoğraf başına araç sayım hatasında, A'ya göre 9 karşılaştırmanın 8'i anlamlıdır (eşleştirilmiş Wilcoxon + Benjamini–Hochberg, p < 0,01; 10.000 bootstrap ile %95 güven aralığı). Tek istisna gecede B'dir (p = 0,13). Ayrıntı: [`analiz/`](analiz/).
 
+## Teslim dosyaları
+
+| Dosya | İçerik |
+|---|---|
+| [`rapor/`](rapor/) | Proje raporu (PDF ve Word, 16 sayfa) |
+| [`MODEL_KARTI.md`](MODEL_KARTI.md) | Model kartı: amaç, veri, sonuçlar, sınırlılıklar, etik |
+| [`sunum/`](sunum/) | Proje sunumu (PowerPoint, konuşmacı notlarıyla) |
+| [`notebooks/`](notebooks/) | Kod: Colab not defterleri |
+
 ## Klasörler
 
 | Klasör | İçerik |
@@ -67,8 +76,8 @@ Toplam eğitim süresi yaklaşık 16–17 saattir (7 YOLO + 1 CycleGAN). Not def
 ## Veri setleri ve lisanslar
 
 - **BDD100K** (Yu vd., CVPR 2020): eğitim ve araştırma amaçlı kullanım
-- **DAWN** (Kenk ve Hassaballah, 2020): açık veri
-- **RTTS / RESIDE** (Li vd., IEEE TIP 2019): açık veri
+- **DAWN** (Kenk ve Hassaballah, 2020): akademik kullanım serbest, ticari kullanım yasak
+- **RTTS / RESIDE** (Li vd., IEEE TIP 2019): araştırma amaçlı kullanım
 
 Veri setlerinin kendisi bu depoda yoktur; not defterleri onları kaynağından indirir.
 
