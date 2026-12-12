@@ -63,7 +63,7 @@ Gündüz fotoğraflarıyla eğitilen bir araç dedektörü gece ve siste başar�
 | 5 | `Adim5_Sis_Deneyleri` | Sis üretimi, S1, S2, S3, DAWN ve RTTS testi | ~6 saat |
 | 6 | `Adim6_Canli_Demo` | Gradio arayüzü: fotoğraf yükle, A ile seçilen modeli karşılaştır | GPU gerekmez |
 
-Toplam eğitim süresi yaklaşık 16–17 saattir (7 YOLO + 1 CycleGAN). Not defterleri ara sonuçları Google Drive'da `ML_Proje/` klasörüne yazar ve sonraki adım oradan okur.
+Not defterleri, Colab'da çalıştırıldıkları haliyle **çıktıları ve grafikleriyle birlikte** depodadır. Toplam eğitim süresi yaklaşık 16–17 saattir (7 YOLO + 1 CycleGAN). Not defterleri ara sonuçları Google Drive'da `ML_Proje/` klasörüne yazar ve sonraki adım oradan okur.
 
 **Eğitilmiş modeller** (`best.pt`, her biri ~20 MB) boyutları nedeniyle bu depoya konmadı; Google Drive'da `ML_Proje/deneyler/` altında duruyor ve istenirse paylaşılabilir.
 
