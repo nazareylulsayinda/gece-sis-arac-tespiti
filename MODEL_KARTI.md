@@ -38,7 +38,7 @@ Bütün modeller **aynı ayarlarla** eğitildi; değişen tek şey eğitim veris
 
 **Amaçlanan kullanım**
 - Gündüz fotoğraflarından üretilen sentetik gece ve sis verisinin, kötü hava ve ışık koşullarında araç tespitine katkısını **araştırmak**.
-- Ders ve eğitim amaçlı gösterim (Adım 6'daki Gradio arayüzü).
+- Ders ve eğitim amaçlı gösterim (`uygulama/` klasöründeki internetsiz masaüstü uygulaması; Colab'da Adım 6).
 
 **Kapsam dışı kullanımlar (kullanılmamalı)**
 - Gerçek bir araçta sürüş kararı vermek, sürücü destek sistemi ya da otonom sürüş. Model hiçbir gerçek yol testinden geçmedi.

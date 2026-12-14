@@ -41,6 +41,7 @@ Gündüz fotoğraflarıyla eğitilen bir araç dedektörü gece ve siste başar�
 | [`MODEL_KARTI.md`](MODEL_KARTI.md) | Model kartı: amaç, veri, sonuçlar, sınırlılıklar, etik |
 | [`sunum/`](sunum/) | Proje sunumu (PowerPoint, konuşmacı notlarıyla) |
 | [`notebooks/`](notebooks/) | Kod: Colab not defterleri |
+| [`uygulama/`](uygulama/) | Masaüstü demo uygulaması (internetsiz, Gradio) |
 
 ## Klasörler
 
@@ -61,7 +62,7 @@ Gündüz fotoğraflarıyla eğitilen bir araç dedektörü gece ve siste başar�
 | 3 | `Adim3_GAN_Egitimi` | CycleGAN eğitimi (24 epoch), FID | ~3,5 saat |
 | 4 | `Adim4_Sentetik_Veri_Deneyleri` | Gece modelleri B, C, D ve gece testi | ~6 saat |
 | 5 | `Adim5_Sis_Deneyleri` | Sis üretimi, S1, S2, S3, DAWN ve RTTS testi | ~6 saat |
-| 6 | `Adim6_Canli_Demo` | Gradio arayüzü: fotoğraf yükle, A ile seçilen modeli karşılaştır | GPU gerekmez |
+| 6 | `Adim6_Canli_Demo` | Colab'da Gradio arayüzü (masaüstü uygulamasının yedeği, bkz. [`uygulama/`](uygulama/)) | GPU gerekmez |
 
 Not defterleri, Colab'da çalıştırıldıkları haliyle **çıktıları ve grafikleriyle birlikte** depodadır. Toplam eğitim süresi yaklaşık 16–17 saattir (7 YOLO + 1 CycleGAN). Not defterleri ara sonuçları Google Drive'da `ML_Proje/` klasörüne yazar ve sonraki adım oradan okur.
 
